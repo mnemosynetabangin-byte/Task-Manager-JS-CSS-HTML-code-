@@ -1,0 +1,44 @@
+.page-wrapper {
+display: flex; /* Enable Flexbox */
+gap: 30px; /* Space between columns */
+max-width: 1100px;
+margin: 40px auto; /* Center on page */
+padding: 0 20px;
+align-items: flex-start; /* Columns start at top, don't stretch */
+}
+.main-content {
+flex: 3; /* Main content takes 3 parts of available space */
+}
+.sidebar {
+flex: 1; /* Sidebar takes 1 part = roughly 25% width */
+background-color: #F5F5F5;
+border-radius: 8px;
+padding: 24px;
+}
+.post {
+background-color: white;
+border-left: 4px solid #0E9AA7;
+padding: 20px;
+margin-bottom: 20px;
+border-radius: 0 8px 8px 0;
+}
+.post h3 {
+color: #0D1B2A;
+margin-bottom: 8px;
+}
+.sidebar h2 {
+color: #0D1B2A;
+font-size: 16px;
+margin-bottom: 10px;
+margin-top: 20px;
+}
+.sidebar ul {
+padding-left: 16px;
+}
+.sidebar li {
+margin-bottom: 6px;
+}
+.sidebar a {
+color: #0E9AA7;
+text-decoration: none;
+}

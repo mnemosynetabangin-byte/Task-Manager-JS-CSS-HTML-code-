@@ -1,0 +1,93 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 20px;
+    background: #f4f4f4;
+}
+
+h1 {
+    margin-bottom: 20px;
+}
+
+.category-controls {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.category {
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+}
+
+.task-form {
+    display: flex;
+    gap: 10px;
+    margin: 10px 0 15px;
+}
+
+.task-form input[type="text"] {
+    flex: 1;
+}
+
+.task {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    padding: 8px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.task-text.completed {
+    text-decoration: line-through;
+    color: #888;
+    opacity: 0.7;
+}
+
+.due-date {
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: .8rem;
+    font-weight: bold;
+}
+
+.overdue {
+    background: #e53935;
+    color: white;
+}
+
+.urgent {
+    background: #fb8c00;
+    color: white;
+}
+
+.upcoming {
+    background: #fdd835;
+    color: black;
+}
+
+.future {
+    background: #43a047;
+    color: white;
+}
+
+button {
+    cursor: pointer;
+    padding: 6px 10px;
+}
+
+input,
+select {
+    padding: 6px;
+}

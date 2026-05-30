@@ -1,0 +1,60 @@
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+.navbar {
+display: flex;
+justify-content: space-between;
+align-items: center;
+background-color: #b55ed8;
+padding: 0 90px;
+height: 64px;
+position: fixed; 
+top: 0;
+left: 0;
+width: 100%;
+z-index: 1000;
+}
+
+.logo {
+color: #4c1162;
+font-size: 20px;
+font-weight: bold;
+letter-spacing: 1px;
+}
+
+.nav-links {
+display: flex;
+list-style: none;
+gap: 32px;
+align-items: center;
+}
+
+.nav-links a {
+color: white;
+text-decoration: none;
+font-size: 15px;
+transition: color 0.2s;
+}
+
+.nav-links a:hover {
+color: #7014e8;
+}
+
+body {
+padding-top: 64px;
+font-family: Arial, sans-serif;
+}
+
+.content {
+padding: 60px 40px;
+}
+
+.magazine-grid {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+grid-template-rows: 300px 200px;
+gap: 16px;
+}
